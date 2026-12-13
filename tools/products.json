@@ -283,35 +283,35 @@
     ]
   },
   {
-    "group": "Salves",
+    "group": "Hand balms",
     "items": [
       {
         "id": "calendula-salve",
-        "name": "Calendula salve",
-        "kind": "2 oz tin",
+        "name": "Calendula hand balm, unscented",
+        "kind": "2 oz (57 g) tin",
         "price": 14,
-        "stock": 3,
-        "hidden": true,
+        "stock": 5,
+        "hidden": false,
         "photos": [
           "calendula-salve.jpg",
           "calendula-salve-open.jpg"
         ],
-        "alt": "Aluminum tins of calendula salve with fennec-and-moon labels",
-        "desc": "Ingredients coming."
+        "alt": "Aluminum tins of calendula hand balm with fennec-and-moon labels",
+        "desc": "A firm, buttery balm for hands that garden, bake and wash a hundred dishes. Warms on contact and leaves skin soft without making everything you touch greasy. Ingredients: Olive oil infused with calendula flowers, beeswax, cocoa butter, coconut oil, arrowroot powder, vitamin E. Contains beeswax and calendula (daisy family). External use only. Patch test first; stop use if irritation occurs. Keep out of eyes."
       },
       {
         "id": "calendula-lavender-salve",
-        "name": "Calendula & lavender salve",
-        "kind": "2 oz tin",
+        "name": "Calendula & lavender hand balm",
+        "kind": "2 oz (57 g) tin",
         "price": 14,
-        "stock": 3,
-        "hidden": true,
+        "stock": 5,
+        "hidden": false,
         "photos": [
           "calendula-salve-open.jpg",
           "calendula-salve.jpg"
         ],
-        "alt": "An open tin of calendula and lavender salve",
-        "desc": "Ingredients coming."
+        "alt": "An open tin of calendula and lavender hand balm",
+        "desc": "The same buttery balm with a little lavender essential oil, for anyone who wants their hands to smell like the garden. Ingredients: Olive oil infused with calendula flowers, beeswax, cocoa butter, coconut oil, arrowroot powder, vitamin E, lavender essential oil. Contains beeswax and calendula (daisy family). External use only. Patch test first; stop use if irritation occurs. Keep out of eyes."
       }
     ]
   }

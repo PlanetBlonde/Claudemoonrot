@@ -112,5 +112,17 @@
     "price": 5,
     "stock": 3,
     "image": "black-tourmaline-tumbles.jpg"
+  },
+  "calendula-salve": {
+    "name": "Calendula hand balm, unscented",
+    "price": 14,
+    "stock": 5,
+    "image": "calendula-salve.jpg"
+  },
+  "calendula-lavender-salve": {
+    "name": "Calendula & lavender hand balm",
+    "price": 14,
+    "stock": 5,
+    "image": "calendula-salve-open.jpg"
   }
 }
