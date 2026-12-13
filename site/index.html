@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,300..700,100,1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="styles.css?v=14">
   <script>
     try { const t = localStorage.getItem('fm-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -79,10 +79,58 @@
 
   <main>
     <section class="block shop" id="shop" aria-labelledby="first">
-      <p class="label">01 / The first shelf</p>
-      <h2 id="first">Crystals, <span class="swash">first</span></h2>
-      <p class="intro">Real stones, photographed honestly, wrapped like they matter. One of a kind means the exact stone pictured. Intuitively chosen means we pick yours from the batch. Flat $6 shipping anywhere in the US.</p>
+      <p class="label">01 / Open now</p>
+      <h2 id="first">The <span class="swash">first</span> shelf</h2>
+      <p class="intro">Candles poured at our kitchen table and real stones, photographed honestly and wrapped like they matter. One of a kind means the exact stone pictured. Intuitively chosen means we pick yours from the batch. Flat $6 shipping anywhere in the US.</p>
       <!-- shop:start -->
+      <h3 class="shelf">Candles</h3>
+      <div class="products">
+        <article class="product reveal" data-id="lavender-candle">
+          <div class="shot">
+            <img src="img/lavender-candle.jpg" alt="Lavender soy candle in a black tin, topped with dried lavender buds" width="800" height="800" loading="lazy">
+          </div>
+          <div class="info">
+            <p class="kind">Soy &middot; 2 oz tin</p>
+            <h3>Lavender candle</h3>
+            <p>Hand-poured soy wax in a 2 oz black tin with our fennec-and-moon lid. Pale purple and scattered with dried lavender buds. Smells like a garden at dusk.</p>
+            <div class="buyrow"><span class="price">$10</span><button class="buy add" type="button" data-id="lavender-candle">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="product reveal" data-id="rose-candle">
+          <div class="shot">
+            <img src="img/rose-candle.jpg" alt="Pink rose soy candle in a black tin, topped with dried rosebuds" width="800" height="800" loading="lazy">
+          </div>
+          <div class="info">
+            <p class="kind">Soy &middot; 2 oz tin</p>
+            <h3>Rose candle</h3>
+            <p>Hand-poured soy wax in a 2 oz black tin with our fennec-and-moon lid. Soft pink with a few dried rosebuds on top. Old-garden rose, not grandma&#x27;s bathroom.</p>
+            <div class="buyrow"><span class="price">$10</span><button class="buy add" type="button" data-id="rose-candle">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="product reveal" data-id="apple-cinnamon-candle">
+          <div class="shot">
+            <img src="img/apple-cinnamon-candle.jpg" alt="Orange apple cinnamon soy candle in a black tin beside its fennec-and-moon lid" width="800" height="800" loading="lazy">
+          </div>
+          <div class="info">
+            <p class="kind">Soy &middot; 2 oz tin</p>
+            <h3>Apple cinnamon candle</h3>
+            <p>Hand-poured soy wax in a 2 oz black tin with our fennec-and-moon lid. The kitchen in October, minus the dishes.</p>
+            <div class="buyrow"><span class="price">$10</span><button class="buy add" type="button" data-id="apple-cinnamon-candle">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="product reveal" data-id="marshmallow-fireside-candle">
+          <div class="shot">
+            <img src="img/marshmallow-fireside-jars.jpg" alt="Beeswax candles in embossed orange, black and red glass jars with fennec lids" width="800" height="800" loading="lazy">
+            <img class="alt" src="img/marshmallow-fireside-jar-open.jpg" alt="" width="800" height="800" loading="lazy">
+          </div>
+          <div class="info">
+            <p class="kind">Beeswax &middot; 4 oz jar &middot; jar color chosen for you</p>
+            <h3>Marshmallow Fireside candle</h3>
+            <p>Beeswax in an embossed glass jar with a printed fennec lid, so it looks good long after it&#x27;s burned down. Toasted marshmallow and woodsmoke. Jars come in orange, black, red or pink; we pick yours unless you note a favorite.</p>
+            <div class="buyrow"><span class="price">$22</span><button class="buy add" type="button" data-id="marshmallow-fireside-candle">Add to bag</button></div>
+          </div>
+        </article>
+      </div>
       <h3 class="shelf">Towers &amp; flames</h3>
       <div class="products">
         <article class="product reveal" data-id="rhodonite-tower">
@@ -304,10 +352,6 @@
       <h2 id="later">Coming <span class="hand">later</span></h2>
       <div class="cards">
         <article class="card reveal">
-          <h3>Candles</h3>
-          <p>Poured in small batches. Burn one for a ritual, a bath, or because the kitchen still smells like burnt toast.</p>
-        </article>
-        <article class="card reveal">
           <h3>Art &amp; jewelry</h3>
           <p>Original pieces by Ajax. Small runs, no restocks, so don't dither.</p>
         </article>
@@ -355,7 +399,7 @@
     <p>&copy; 2026 Fox &amp; Moonrot Mercantile</p>
   </footer>
 
-  <script src="main.js?v=13" defer></script>
-  <script src="shop.js?v=13" defer></script>
+  <script src="main.js?v=14" defer></script>
+  <script src="shop.js?v=14" defer></script>
 </body>
 </html>

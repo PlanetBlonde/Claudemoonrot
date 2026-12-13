@@ -60,6 +60,7 @@ def build():
     # "hidden": true keeps a listing in products.json but off the site and out of checkout.
     for g in groups:
         g["items"] = [i for i in g["items"] if not i.get("hidden")]
+    groups = [g for g in groups if g["items"]]
     parts = []
     for g in groups:
         parts.append(f'      <h3 class="shelf">{html.escape(g["group"])}</h3>\n      <div class="products">\n')

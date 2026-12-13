@@ -1,4 +1,28 @@
 {
+  "lavender-candle": {
+    "name": "Lavender candle",
+    "price": 10,
+    "stock": 3,
+    "image": "lavender-candle.jpg"
+  },
+  "rose-candle": {
+    "name": "Rose candle",
+    "price": 10,
+    "stock": 3,
+    "image": "rose-candle.jpg"
+  },
+  "apple-cinnamon-candle": {
+    "name": "Apple cinnamon candle",
+    "price": 10,
+    "stock": 3,
+    "image": "apple-cinnamon-candle.jpg"
+  },
+  "marshmallow-fireside-candle": {
+    "name": "Marshmallow Fireside candle",
+    "price": 22,
+    "stock": 4,
+    "image": "marshmallow-fireside-jars.jpg"
+  },
   "rhodonite-tower": {
     "name": "Rhodonite tower",
     "price": 45,

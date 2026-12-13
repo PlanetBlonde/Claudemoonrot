@@ -1,5 +1,59 @@
 [
   {
+    "group": "Candles",
+    "items": [
+      {
+        "id": "lavender-candle",
+        "name": "Lavender candle",
+        "kind": "Soy &middot; 2 oz tin",
+        "price": 10,
+        "stock": 3,
+        "photos": [
+          "lavender-candle.jpg"
+        ],
+        "alt": "Lavender soy candle in a black tin, topped with dried lavender buds",
+        "desc": "Hand-poured soy wax in a 2 oz black tin with our fennec-and-moon lid. Pale purple and scattered with dried lavender buds. Smells like a garden at dusk."
+      },
+      {
+        "id": "rose-candle",
+        "name": "Rose candle",
+        "kind": "Soy &middot; 2 oz tin",
+        "price": 10,
+        "stock": 3,
+        "photos": [
+          "rose-candle.jpg"
+        ],
+        "alt": "Pink rose soy candle in a black tin, topped with dried rosebuds",
+        "desc": "Hand-poured soy wax in a 2 oz black tin with our fennec-and-moon lid. Soft pink with a few dried rosebuds on top. Old-garden rose, not grandma's bathroom."
+      },
+      {
+        "id": "apple-cinnamon-candle",
+        "name": "Apple cinnamon candle",
+        "kind": "Soy &middot; 2 oz tin",
+        "price": 10,
+        "stock": 3,
+        "photos": [
+          "apple-cinnamon-candle.jpg"
+        ],
+        "alt": "Orange apple cinnamon soy candle in a black tin beside its fennec-and-moon lid",
+        "desc": "Hand-poured soy wax in a 2 oz black tin with our fennec-and-moon lid. The kitchen in October, minus the dishes."
+      },
+      {
+        "id": "marshmallow-fireside-candle",
+        "name": "Marshmallow Fireside candle",
+        "kind": "Beeswax &middot; 4 oz jar &middot; jar color chosen for you",
+        "price": 22,
+        "stock": 4,
+        "photos": [
+          "marshmallow-fireside-jars.jpg",
+          "marshmallow-fireside-jar-open.jpg"
+        ],
+        "alt": "Beeswax candles in embossed orange, black and red glass jars with fennec lids",
+        "desc": "Beeswax in an embossed glass jar with a printed fennec lid, so it looks good long after it's burned down. Toasted marshmallow and woodsmoke. Jars come in orange, black, red or pink; we pick yours unless you note a favorite."
+      }
+    ]
+  },
+  {
     "group": "Towers & flames",
     "items": [
       {
@@ -225,6 +279,39 @@
         "desc": "Deep glossy black with a few silver flecks. The little black dress of the rock world: goes with everything.",
         "stock": 3,
         "id": "black-tourmaline-tumble"
+      }
+    ]
+  },
+  {
+    "group": "Salves",
+    "items": [
+      {
+        "id": "calendula-salve",
+        "name": "Calendula salve",
+        "kind": "2 oz tin",
+        "price": 14,
+        "stock": 3,
+        "hidden": true,
+        "photos": [
+          "calendula-salve.jpg",
+          "calendula-salve-open.jpg"
+        ],
+        "alt": "Aluminum tins of calendula salve with fennec-and-moon labels",
+        "desc": "Ingredients coming."
+      },
+      {
+        "id": "calendula-lavender-salve",
+        "name": "Calendula & lavender salve",
+        "kind": "2 oz tin",
+        "price": 14,
+        "stock": 3,
+        "hidden": true,
+        "photos": [
+          "calendula-salve-open.jpg",
+          "calendula-salve.jpg"
+        ],
+        "alt": "An open tin of calendula and lavender salve",
+        "desc": "Ingredients coming."
       }
     ]
   }
