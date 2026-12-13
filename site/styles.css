@@ -238,6 +238,29 @@ footer p { margin: .5rem auto; max-width: 44rem; line-height: 1.7; }
 button.buy { border: 0; font: 700 1rem/1 "Bricolage Grotesque", sans-serif; cursor: pointer; }
 button.buy:disabled { background: transparent; color: var(--ink-dim); border: 1px dashed var(--line); font-weight: 500; font-size: .9rem; cursor: default; }
 
+/* merch carousel */
+.carousel { position: relative; }
+.car-track {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(15rem, 1fr);
+  gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  padding: .25rem .25rem 1rem; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+@media (min-width: 900px) { .car-track { grid-auto-columns: calc((100% - 3.75rem) / 4); } }
+.car-track:focus-visible { outline: 2px solid var(--rose); outline-offset: 4px; }
+.car-item { scroll-snap-align: start; }
+.car-item .shot { display: block; }
+.car-btn {
+  position: absolute; top: 38%; z-index: 2; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 1.2rem; cursor: pointer;
+  box-shadow: 0 .4rem 1rem rgba(0, 0, 0, .3); transition: opacity .3s ease;
+}
+.car-btn.prev { left: -1.1rem; }
+.car-btn.next { right: -1.1rem; }
+.car-btn:disabled { opacity: 0; pointer-events: none; }
+.car-all { margin: 1.25rem 0 0; font: 400 .8rem/1.4 "Space Mono", monospace; text-transform: uppercase; letter-spacing: .12em; }
+.car-all a { color: var(--rose); text-decoration: none; border-bottom: 1px solid currentColor; }
+@media (max-width: 700px) { .car-btn { display: none; } .car-track { grid-auto-columns: 78%; } }
+
 /* bag */
 .bag-tab {
   position: fixed; right: 1rem; bottom: 1rem; z-index: 20;

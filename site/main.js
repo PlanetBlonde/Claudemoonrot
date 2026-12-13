@@ -47,6 +47,23 @@
     }, 1100);
   }
 
+  // Merch carousel: arrows scroll one card at a time and hide at either end.
+  document.querySelectorAll('[data-carousel]').forEach(car => {
+    const track = car.querySelector('.car-track');
+    const prev = car.querySelector('.prev');
+    const next = car.querySelector('.next');
+    const step = () => (track.querySelector('.car-item')?.offsetWidth || 240) + 20;
+    const sync = () => {
+      prev.disabled = track.scrollLeft < 8;
+      next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 8;
+    };
+    prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: still ? 'auto' : 'smooth' }));
+    next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: still ? 'auto' : 'smooth' }));
+    track.addEventListener('scroll', sync, { passive: true });
+    addEventListener('resize', sync);
+    sync();
+  });
+
   // Scroll reveals
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });

@@ -12,6 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGE = ROOT / "site" / "index.html"
 DATA = ROOT / "tools" / "products.json"
 CATALOG = ROOT / "site" / "catalog.json"
+MERCH = ROOT / "tools" / "merch.json"
 
 SHAPES = {
     "tower": '<path d="M50 6 L68 26 L68 112 L32 112 L32 26 Z"/><path d="M32 26 H68 M50 6 V26"/>',
@@ -55,6 +56,31 @@ def card(item):
 '''
 
 
+def merch_card(item):
+    # Fourthwall titles end in "(Dark)" or "(Light)"; the photo already shows the colour.
+    name = re.sub(r"\s*\((dark|light)\)\s*$", "", item["name"], flags=re.I)
+    kind = "Hoodie" if "hoodie" in name.lower() else "Tee" if "tee" in name.lower() else "Merch"
+    return f'''        <article class="product car-item">
+          <a class="shot" href="{item["url"]}" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/{item["photo"]}" alt="{html.escape(item["name"])}" width="800" height="800" loading="lazy">
+          </a>
+          <div class="info">
+            <p class="kind">{kind} &middot; made to order</p>
+            <h3>{html.escape(name)}</h3>
+            <div class="buyrow"><span class="price">${item["price"]:.2f}</span><a class="buy" href="{item["url"]}" target="_blank" rel="noopener">Buy &#8599;</a></div>
+          </div>
+        </article>
+'''
+
+
+def replace_between(page, tag, body):
+    new, n = re.subn(rf"(<!-- {tag}:start -->\n).*?(\s*<!-- {tag}:end -->)",
+                     lambda m: m.group(1) + body.rstrip("\n") + m.group(2), page, flags=re.S)
+    if n != 1:
+        raise SystemExit(f"{tag} markers not found in index.html")
+    return new
+
+
 def build():
     groups = json.loads(DATA.read_text())
     # "hidden": true keeps a listing in products.json but off the site and out of checkout.
@@ -66,13 +92,10 @@ def build():
         parts.append(f'      <h3 class="shelf">{html.escape(g["group"])}</h3>\n      <div class="products">\n')
         parts.extend(card(i) for i in g["items"])
         parts.append("      </div>\n")
-    page = PAGE.read_text()
-    new, n = re.subn(r"(<!-- shop:start -->\n).*?(\s*<!-- shop:end -->)",
-                     lambda m: m.group(1) + "".join(parts).rstrip("\n") + m.group(2),
-                     page, flags=re.S)
-    if n != 1:
-        raise SystemExit("shop markers not found in index.html")
-    PAGE.write_text(new)
+    page = replace_between(PAGE.read_text(), "shop", "".join(parts))
+    merch = json.loads(MERCH.read_text()) if MERCH.exists() else []
+    page = replace_between(page, "merch", "".join(merch_card(m) for m in merch))
+    PAGE.write_text(page)
     # Server-side price list: checkout.php charges from this, never from the browser.
     catalog = {i["id"]: {"name": i["name"], "price": i["price"], "stock": i.get("stock", 0),
                          "image": (i.get("photos") or [None])[0]}

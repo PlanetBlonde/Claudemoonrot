@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,300..700,100,1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=17">
   <script>
     try { const t = localStorage.getItem('fm-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -346,32 +346,86 @@
 
     <section class="block shop" id="wear" aria-labelledby="wear-h">
       <p class="label">02 / Wear it</p>
-      <h2 id="wear-h">The <span class="hand">hoodie</span></h2>
-      <p class="intro">The sleepy fennec and moon, embroidered small on the left chest. Made to order by our merch partner, so the Buy button opens our merch shop.</p>
-      <div class="products">
-        <article class="product reveal">
-          <div class="shot">
-            <img src="img/moonrot-hoodie-dark.jpg" alt="Black hoodie with the Fox and Moonrot logo embroidered in cream and rose" width="800" height="800" loading="lazy">
-          </div>
+      <h2 id="wear-h">Merch <span class="hand">&amp; mischief</span></h2>
+      <p class="intro">Hoodies and tees, printed or embroidered to order by our merch partner. Buttons open our merch shop.</p>
+      <div class="carousel" data-carousel>
+        <button class="car-btn prev" type="button" aria-label="Scroll back">&larr;</button>
+        <div class="car-track" tabindex="0" aria-label="Merch">
+      <!-- merch:start -->
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/feral-after-moonrise-hoodie-dark" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-feral-after-moonrise-hoodie-dark.jpg" alt="Feral After Moonrise Hoodie (Dark)" width="800" height="800" loading="lazy">
+          </a>
           <div class="info">
-            <p class="kind">Embroidered &middot; made to order</p>
-            <h3>Moonrot Hoodie: black</h3>
-            <p>Black, stitched in cream and rose. The one you'll live in from October to April.</p>
-            <div class="buyrow"><span class="price">$33.30</span><a class="buy" href="https://shop.foxandmoonrot.com/products/moonrot-hoodie-dark" target="_blank" rel="noopener">Buy &#8599;</a></div>
+            <p class="kind">Hoodie &middot; made to order</p>
+            <h3>Feral After Moonrise Hoodie</h3>
+            <div class="buyrow"><span class="price">$44.44</span><a class="buy" href="https://shop.foxandmoonrot.com/products/feral-after-moonrise-hoodie-dark" target="_blank" rel="noopener">Buy &#8599;</a></div>
           </div>
         </article>
-        <article class="product reveal">
-          <div class="shot">
-            <img src="img/moonrot-hoodie-light.jpg" alt="Dusty rose hoodie with the Fox and Moonrot logo embroidered in black" width="800" height="800" loading="lazy">
-          </div>
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/feral-after-moonrise-hoodie-light" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-feral-after-moonrise-hoodie-light.jpg" alt="Feral After Moonrise Hoodie (Light)" width="800" height="800" loading="lazy">
+          </a>
           <div class="info">
-            <p class="kind">Embroidered &middot; made to order</p>
-            <h3>Moonrot Hoodie: rose</h3>
-            <p>Dusty rose, stitched in black. Same sleepy fennec, softer mood.</p>
-            <div class="buyrow"><span class="price">$33.30</span><a class="buy" href="https://shop.foxandmoonrot.com/products/moonrot-hoodie-light" target="_blank" rel="noopener">Buy &#8599;</a></div>
+            <p class="kind">Hoodie &middot; made to order</p>
+            <h3>Feral After Moonrise Hoodie</h3>
+            <div class="buyrow"><span class="price">$44.44</span><a class="buy" href="https://shop.foxandmoonrot.com/products/feral-after-moonrise-hoodie-light" target="_blank" rel="noopener">Buy &#8599;</a></div>
           </div>
         </article>
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/i-pin-things-that-bother-me-tee" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-i-pin-things-that-bother-me-tee.jpg" alt="I Pin Things That Bother Me Tee" width="800" height="800" loading="lazy">
+          </a>
+          <div class="info">
+            <p class="kind">Tee &middot; made to order</p>
+            <h3>I Pin Things That Bother Me Tee</h3>
+            <div class="buyrow"><span class="price">$27.77</span><a class="buy" href="https://shop.foxandmoonrot.com/products/i-pin-things-that-bother-me-tee" target="_blank" rel="noopener">Buy &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/i-pin-things-that-bother-me-tee-dark" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-i-pin-things-that-bother-me-tee-dark.jpg" alt="I Pin Things That Bother Me Tee (Dark)" width="800" height="800" loading="lazy">
+          </a>
+          <div class="info">
+            <p class="kind">Tee &middot; made to order</p>
+            <h3>I Pin Things That Bother Me Tee</h3>
+            <div class="buyrow"><span class="price">$27.77</span><a class="buy" href="https://shop.foxandmoonrot.com/products/i-pin-things-that-bother-me-tee-dark" target="_blank" rel="noopener">Buy &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/moonrot-hoodie-dark" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-moonrot-hoodie-dark.jpg" alt="Moonrot Hoodie (Dark)" width="800" height="800" loading="lazy">
+          </a>
+          <div class="info">
+            <p class="kind">Hoodie &middot; made to order</p>
+            <h3>Moonrot Hoodie</h3>
+            <div class="buyrow"><span class="price">$33.33</span><a class="buy" href="https://shop.foxandmoonrot.com/products/moonrot-hoodie-dark" target="_blank" rel="noopener">Buy &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/moonrot-hoodie-light" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-moonrot-hoodie-light.jpg" alt="Moonrot Hoodie (Light)" width="800" height="800" loading="lazy">
+          </a>
+          <div class="info">
+            <p class="kind">Hoodie &middot; made to order</p>
+            <h3>Moonrot Hoodie</h3>
+            <div class="buyrow"><span class="price">$33.33</span><a class="buy" href="https://shop.foxandmoonrot.com/products/moonrot-hoodie-light" target="_blank" rel="noopener">Buy &#8599;</a></div>
+          </div>
+        </article>
+        <article class="product car-item">
+          <a class="shot" href="https://shop.foxandmoonrot.com/products/my-familiar-has-a-charging-dock-tee-dark" target="_blank" rel="noopener" tabindex="-1">
+            <img src="img/merch-my-familiar-has-a-charging-dock-tee-dark.jpg" alt="My Familiar Has a Charging Dock Tee (Dark)" width="800" height="800" loading="lazy">
+          </a>
+          <div class="info">
+            <p class="kind">Tee &middot; made to order</p>
+            <h3>My Familiar Has a Charging Dock Tee</h3>
+            <div class="buyrow"><span class="price">$27.77</span><a class="buy" href="https://shop.foxandmoonrot.com/products/my-familiar-has-a-charging-dock-tee-dark" target="_blank" rel="noopener">Buy &#8599;</a></div>
+          </div>
+        </article>      <!-- merch:end -->
+        </div>
+        <button class="car-btn next" type="button" aria-label="Scroll forward">&rarr;</button>
       </div>
+      <p class="car-all"><a href="https://shop.foxandmoonrot.com/" target="_blank" rel="noopener">See the whole merch shop &#8599;</a></p>
     </section>
 
     <section class="block later" aria-labelledby="later">
@@ -426,7 +480,7 @@
     <p>&copy; 2026 Fox &amp; Moonrot Mercantile</p>
   </footer>
 
-  <script src="main.js?v=16" defer></script>
-  <script src="shop.js?v=16" defer></script>
+  <script src="main.js?v=17" defer></script>
+  <script src="shop.js?v=17" defer></script>
 </body>
 </html>
