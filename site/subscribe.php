@@ -1,5 +1,5 @@
 <?php
-// Collects launch-letter signups into a CSV that lives one level above
+// Collects letter signups into a CSV that lives one level above
 // public_html, so it can never be downloaded from the website.
 header('Content-Type: application/json');
 
@@ -39,7 +39,7 @@ while (($row = fgetcsv($fh, 0, ',', '"', '')) !== false) {
     if (isset($row[0]) && strtolower($row[0]) === $needle) {
         flock($fh, LOCK_UN);
         fclose($fh);
-        reply(true, "You're already on the list. We'll write when the doors open.");
+        reply(true, "You're already on the list. We'll write when something new lands.");
     }
 }
 
@@ -54,8 +54,8 @@ fclose($fh);
 @mail(
     'moon@foxandmoonrot.com',
     'New letter signup: ' . $email,
-    $email . " just signed up for the launch letter.\n\nThe full list lives in private/subscribers.csv on the hosting account.",
+    $email . " just signed up for the letter.\n\nThe full list lives in private/subscribers.csv on the hosting account.",
     "From: Fox & Moonrot <moon@foxandmoonrot.com>\r\nContent-Type: text/plain; charset=utf-8"
 );
 
-reply(true, "You're on the list. We'll write when the doors open.");
+reply(true, "You're on the list. We'll write when something new lands.");

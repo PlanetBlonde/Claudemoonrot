@@ -133,6 +133,9 @@ body {
 .lede { position: relative; font-size: clamp(1.25rem, 2.6vw, 1.9rem); line-height: 1.25; margin: 1.5rem 0 1rem; max-width: 34rem; }
 .lede .hand { font-size: 1.2em; }
 .status { color: var(--ink-dim); margin: 0; display: flex; align-items: center; gap: .6rem; }
+.status { flex-wrap: wrap; row-gap: .3rem; }
+.status .open { white-space: nowrap; }
+.status a { white-space: nowrap; color: var(--rose); text-decoration: none; border-bottom: 1px solid currentColor; }
 .dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--rose); animation: pulse 2s ease-in-out infinite; }
 
 /* marquee */

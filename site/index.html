@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,300..700,100,1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=15">
+  <link rel="stylesheet" href="styles.css?v=16">
   <script>
     try { const t = localStorage.getItem('fm-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -23,7 +23,7 @@
     <button class="toggle" type="button" aria-pressed="false" aria-label="Switch to day">
       <span>Night</span><i aria-hidden="true"></i><span>Day</span>
     </button>
-    <a class="nav-cta" href="#letter">Get the letter</a>
+    <a class="nav-cta" href="#shop">Shop</a>
   </nav>
 
   <header class="hero" id="top">
@@ -67,7 +67,7 @@
       <span class="line" data-text="MOONROT"></span>
     </h1>
     <p class="lede">Oddities, plants &amp; curiosities for <span class="hand">the curious</span> and <span class="swash">the brave.</span></p>
-    <p class="status"><span class="dot" aria-hidden="true"></span> The shop isn't open yet. Candles curing, crystals getting their portraits taken.</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span> <span class="open">The shop is open.</span> <a href="#shop">Candles, crystals &amp; hand balms &rarr;</a></p>
   </header>
 
   <div class="marquee" aria-hidden="true">
@@ -126,7 +126,7 @@
           <div class="info">
             <p class="kind">Beeswax &middot; 4 oz jar &middot; jar color chosen for you</p>
             <h3>Marshmallow Fireside candle</h3>
-            <p>Beeswax in an embossed glass jar with a printed fennec lid, so it looks good long after it&#x27;s burned down. Toasted marshmallow and woodsmoke. Jars come in orange, black, red or pink; we pick yours unless you note a favorite.</p>
+            <p>Beeswax in an embossed glass jar with a printed fennec lid, so it looks good long after it&#x27;s burned down. Toasted marshmallow and woodsmoke. Jars come in orange, black, red, pink or purple; we pick yours unless you note a favorite.</p>
             <div class="buyrow"><span class="price">$22</span><button class="buy add" type="button" data-id="marshmallow-fireside-candle">Add to bag</button></div>
           </div>
         </article>
@@ -407,9 +407,9 @@
     </section>
 
     <section class="block letter" id="letter" aria-labelledby="letter-h">
-      <p class="label">05 / When the doors open</p>
+      <p class="label">05 / Moon mail</p>
       <h2 id="letter-h">Get <span class="swash">the</span> <span class="hand">letter</span></h2>
-      <p>One email when the shop opens. Maybe one more on a full moon. Never sold, never shared.</p>
+      <p>An email when new stones and candles land. Maybe one more on a full moon. Never sold, never shared.</p>
       <form class="signup" action="subscribe.php" method="post">
         <label class="sr" for="email">Email address</label>
         <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@somewhere.com">
@@ -426,7 +426,7 @@
     <p>&copy; 2026 Fox &amp; Moonrot Mercantile</p>
   </footer>
 
-  <script src="main.js?v=15" defer></script>
-  <script src="shop.js?v=15" defer></script>
+  <script src="main.js?v=16" defer></script>
+  <script src="shop.js?v=16" defer></script>
 </body>
 </html>
