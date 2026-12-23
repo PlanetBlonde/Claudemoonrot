@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <mask id="cres"><rect width="512" height="512" fill="#fff"/><circle cx="388" cy="118" r="74" fill="#000"/></mask>
+    <radialGradient id="glow" cx="352" cy="148" r="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3edd3" stop-opacity=".28"/><stop offset="1" stop-color="#f3edd3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="352" cy="148" r="150" fill="url(#glow)"/>
+  <circle cx="352" cy="148" r="82" fill="#f3edd3" mask="url(#cres)"/>
+  <g transform="translate(70 190) scale(1.38)">
+    <path d="M34 84 Q-14 20 2 -26 Q12 -40 26 -30 Q66 6 84 64 L116 64 Q134 6 174 -30 Q188 -40 198 -26 Q214 20 166 84 L188 104 L100 170 L12 104 Z" fill="#ead6ae"/>
+    <path d="M40 70 Q6 22 14 -14 Q48 14 72 60 Z" fill="#e7b7a6"/>
+    <path d="M160 70 Q194 22 186 -14 Q152 14 128 60 Z" fill="#e7b7a6"/>
+    <path d="M12 104 L74 112 L100 170 Z M188 104 L126 112 L100 170 Z" fill="#fbf3e2"/>
+    <path d="M60 96 q9 7 18 0 M122 96 q9 7 18 0" fill="none" stroke="#2a1d12" stroke-width="4" stroke-linecap="round"/>
+    <path d="M92 158 L108 158 L100 169 Z" fill="#2a1d12"/>
+  </g>
+</svg>

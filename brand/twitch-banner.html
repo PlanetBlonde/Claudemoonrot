@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,500,100,1&family=Caveat:wght@700&family=Space+Mono&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; }
+  .b { position: relative; width: 1200px; height: 480px; overflow: hidden;
+       background: radial-gradient(ellipse 60% 90% at 78% 40%, #1c261e, #0d110e 70%); }
+  .stars i { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #f3edd3; }
+  .mark { position: absolute; right: 70px; top: 30px; width: 420px; height: 420px; }
+  .txt { position: absolute; left: 90px; top: 50%; transform: translateY(-50%); }
+  .eyebrow { font: 400 15px/1 "Space Mono", monospace; letter-spacing: .24em; color: #a6b86e; margin: 0 0 18px; }
+  h1 { margin: 0; font: 800 104px/.88 "Bricolage Grotesque", sans-serif; letter-spacing: -.035em; color: #f4e9d2; }
+  h1 em { font: italic 500 110px/.88 "Fraunces", serif; font-variation-settings: "SOFT" 100, "WONK" 1; color: #f0928a; letter-spacing: 0; }
+  .tag { margin: 26px 0 0; font: 700 34px/1.15 "Caveat", cursive; color: #c4b2f0; max-width: 560px; }
+</style></head><body>
+<div class="b">
+  <div class="stars" id="s"></div>
+  <img class="mark" src="fox-and-moonrot-mark-clear.svg" alt="">
+  <div class="txt">
+    <p class="eyebrow">LIVE FROM THE KITCHEN TABLE</p>
+    <h1>Fox <em>&amp;</em><br>Moonrot</h1>
+    <p class="tag">art, candles, crystals &amp; cozy games,<br>with the moon and the fox</p>
+  </div>
+</div>
+<script>
+  // Fixed seed so every render puts the stars in the same place.
+  let x = 7; const r = () => (x = (x * 9301 + 49297) % 233280) / 233280;
+  const s = document.getElementById('s');
+  for (let i = 0; i < 90; i++) {
+    const e = document.createElement('i'); const z = 1 + r() * 2;
+    Object.assign(e.style, { left: r() * 1200 + 'px', top: r() * 480 + 'px', width: z + 'px', height: z + 'px', opacity: .25 + r() * .6 });
+    s.appendChild(e);
+  }
+</script>
+</body></html>
